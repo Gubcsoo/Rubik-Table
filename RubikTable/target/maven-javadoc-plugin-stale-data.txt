@@ -1,0 +1,42 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+--release
+26
+-sourcepath
+'C:/Users/mihal/OneDrive/Dokumentumok/NetBeansProjects/RubikTable/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/mihal/OneDrive/Dokumentumok/NetBeansProjects/RubikTable/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'RubikTable 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'RubikTable 1.0-SNAPSHOT API'
+com.mycompany.rubiktable
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\src\main\java = 1794046869678
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\allclasses-index.html = 1794064845691
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\allpackages-index.html = 1794064845697
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\element-list = 1794064845561
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\help-doc.html = 1794064845744
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\index-all.html = 1794064845731
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\index.html = 1794064845737
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\member-search-index.js = 1794064845704
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\module-search-index.js = 1794064845699
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\overview-tree.html = 1794064845662
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\package-search-index.js = 1794064845701
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\search.html = 1794064845735
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\tag-search-index.js = 1794064845708
+C:\Users\mihal\OneDrive\Dokumentumok\NetBeansProjects\RubikTable\target\reports\apidocs\type-search-index.js = 1794064845702
